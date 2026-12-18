@@ -1,12 +1,12 @@
 # Task 3 – SQL for Data Analysis
 
-## 📌 Overview
+## Overview
 This task focuses on using SQL to extract and analyze data from an Ecommerce database.  
 The database was created using SQLite and includes customers, products, orders, and order items.
 
 ---
 
-## 🎯 Objective
+## Objective
 - To perform data retrieval using SELECT
 - To filter records using WHERE
 - To sort data using ORDER BY
@@ -26,7 +26,7 @@ The database was created using SQLite and includes customers, products, orders, 
 
 ---
 
-## 🗂 Database Structure
+## Database Structure
 
 The database contains the following tables:
 
@@ -39,7 +39,7 @@ These tables simulate a basic Ecommerce system.
 
 ---
 
-## 🔍 Operations Performed
+## Operations Performed
 
 ### 1. Table Creation
 Created relational tables with primary keys.
